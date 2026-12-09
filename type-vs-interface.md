@@ -5,5 +5,21 @@
 ## Student এর তথ্য আর শিফটের পার্থক্য
 
 ```ts
+type Shift = "morning" | "day";
 
+interface Student {
+    name: string;
+    roll: number;
+}
 
+interface Student {
+    shift: Shift;
+}
+
+const student: Student = {
+    name: "Ruhul",
+    roll: 01,
+     shift: "morning"
+};
+```
+এখানে প্রথমবার student লেখার সময় শুধু নাম আর রোল রাখা হয়েছিল। পরে shi 
