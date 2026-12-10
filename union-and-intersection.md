@@ -10,7 +10,7 @@ type Contact =
 
 type Order ={ orderId: number } & Contact;
 
-const bookOrder: order = {
+const bookOrder: Order = {
     orderId: 42,
     via: "email",
     email: "ruhul.csee@gmail.com",
